@@ -1,0 +1,6 @@
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, DMS! This is a Java code sample file.");
+        // Test query keywords: class, public static, console interface, thread-safe.
+    }
+}
